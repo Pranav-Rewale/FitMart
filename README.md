@@ -10,13 +10,15 @@ FitMart brings shopping and training into one app. A customer can compare home g
   <img src="client/public/fitness-studio.svg" width="480" alt="Illustration of fitness equipment in a studio">
 </p>
 
-## What I changed
+## Interface highlights
 
-I adapted the [original FitMart project](https://github.com/parthbuilds-community/FitMart) with a focus on the first visit. I wanted someone arriving on the homepage to see what the store offers and how to start shopping.
+FitMart makes it easy to explore fitness essentials from the first visit.
 
-- I paired the About section with a fitness studio illustration and arranged the text and artwork side by side on larger screens.
-- I replaced repository promotions with links to shopping categories, training programs, and the About section.
-- I carried the same artwork into the sign-in page and removed the previous deployment's site verification tag.
+- The landing page links directly to shopping categories, training programs, and the About section.
+- A fitness studio illustration complements the About section and sign-in page.
+- Responsive layouts adapt the content for mobile and desktop screens.
+- Clear navigation helps visitors move from browsing to shopping and planning workouts.
+
 
 ## Features
 
