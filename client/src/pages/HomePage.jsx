@@ -668,7 +668,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-5 lg:px-10 py-7 sm:py-8
                         flex flex-col md:flex-row justify-between items-center gap-3 sm:gap-4">
           <span className="font-['DM_Serif_Display'] text-lg text-stone-900">FitMart</span>
-          <p className="text-xs text-stone-400 text-center">© 2026 FitMart. Built at VESIT, Mumbai.</p>
+          <p className="text-xs text-stone-400 text-center">© 2026 FitMart. All rights reserved.</p>
           <div className="flex gap-4 sm:gap-5">
             {["Privacy", "Terms", "Support"].map(l => (
               <button key={l}

@@ -534,8 +534,8 @@ export default function ProductPage() {
                   </p>
                   <p className="text-sm text-stone-600 leading-relaxed">
                     {product.name} by {product.brand} is a premium {product.category?.toLowerCase()} product
-                    trusted by fitness enthusiasts across Mumbai.
-                    {product.badge ? ` Rated as "${product.badge}" by our community.` : ""}
+                    designed for fitness enthusiasts at every level.
+                    {product.badge ? ` Rated as "${product.badge}" by our catalogue.` : ""}
                     {" "}Sourced directly from the manufacturer and verified for authenticity.
                   </p>
                   <div className="grid grid-cols-2 gap-3 sm:gap-4 pt-4">
@@ -588,7 +588,7 @@ export default function ProductPage() {
                     Delivery & Returns
                   </p>
                   {[
-                    { icon: "⚡", title: "Fast Delivery", body: "Orders dispatched within 24 hours. Delivery within 2–5 business days across MMR." },
+                    { icon: "⚡", title: "Fast Delivery", body: "Delivery estimates depend on your shipping address and order details." },
                     { icon: "✓", title: "Free Shipping", body: "Free shipping on all orders above ₹499. Standard charges of ₹49 apply below that threshold." },
                     { icon: "◎", title: "Easy Returns", body: `${product.category === "Wearables" ? "15" : "30"}-day hassle-free returns. Item must be unused and in original packaging.` },
                   ].map(({ icon, title, body }) => (

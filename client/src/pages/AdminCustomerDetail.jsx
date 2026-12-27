@@ -231,7 +231,7 @@ export default function AdminCustomerDetail() {
       <div style="margin-top:8px;color:#78716c;font-size:12px">Tax Invoice · ${new Date(order.createdAt).toLocaleString()}</div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px">
         <div><h4 style="font-size:10px;color:#78716c;text-transform:uppercase">Billed To</h4><div style="margin-top:6px">${customer.name}</div>${customer.email ? `<div style="margin-top:4px">${customer.email}</div>` : ''}${profileAddrHtml ? `<div style="margin-top:8px">${profileAddrHtml}</div>` : ''}</div>
-        <div><h4 style="font-size:10px;color:#78716c;text-transform:uppercase">Sold By</h4><div style="margin-top:6px">FitMart India Pvt. Ltd.</div><div>Mumbai</div></div>
+        <div><h4 style="font-size:10px;color:#78716c;text-transform:uppercase">Sold By</h4><div style="margin-top:6px">FitMart</div><div>Online store</div></div>
       </div>
       <table><thead><tr><th>Item</th><th style="text-align:center">Qty</th><th style="text-align:right">Amount</th></tr></thead><tbody>${itemsHtml}</tbody></table>
       <div class="totals"><div class="total-row"><span>Subtotal</span><span>${fmt(order.total)}</span></div><div class="total-row grand" style="font-weight:700;margin-top:8px;border-top:1px solid #e7e5e3;padding-top:8px"><span>Total Paid</span><span>${fmt(order.total)}</span></div></div>

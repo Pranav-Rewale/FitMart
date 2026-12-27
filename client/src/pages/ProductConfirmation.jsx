@@ -461,8 +461,8 @@ const currentOrderTime = now.toLocaleTimeString("en-IN", {
 
       <div class="billing-card">
         <h3>Sold By</h3>
-        <p>FitMart India Pvt. Ltd.</p>
-        <p>Mumbai, Maharashtra</p>
+        <p>FitMart</p>
+        <p>Online store</p>
         <p>support@fitmart.in</p>
       </div>
 
@@ -556,7 +556,7 @@ const currentOrderTime = now.toLocaleTimeString("en-IN", {
         </div>
 
         <p>
-          © 2026 FitMart India Pvt. Ltd. All rights reserved.
+          © 2026 FitMart All rights reserved.
         </p>
 
         <p>

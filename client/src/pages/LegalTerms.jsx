@@ -234,7 +234,7 @@ const TermsAndConditions = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-5 lg:px-10 py-8 sm:py-10">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
             <span className="font-['DM_Serif_Display'] text-lg text-stone-900">FitMart</span>
-            <p className="text-xs text-stone-400">© 2026 FitMart. Built at VESIT, Mumbai.</p>
+            <p className="text-xs text-stone-400">© 2026 FitMart. All rights reserved.</p>
           </div>
         </div>
       </footer>

@@ -100,7 +100,7 @@ export default function AdminMarketing() {
       explanation:
         "Partner with fitness influencers, gym trainers, and nutrition experts to promote FitMart products. They share authentic reviews and recommendations with their engaged audiences.",
       ecommerceBenefit:
-        "Leverages trusted voices in the fitness community, reaches targeted fitness enthusiasts, and builds brand credibility through third-party endorsement.",
+        "Leverages trusted fitness creators, reaches targeted fitness enthusiasts, and builds brand credibility through third-party endorsement.",
       benefits: [
         "Access to large, highly engaged fitness audiences",
         "Authentic product reviews from trusted figures",
